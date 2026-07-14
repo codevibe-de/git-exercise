@@ -15,3 +15,4 @@ The wolf (*Canis lupus*) is a large canine native to Eurasia and North America.
 - Wolves are apex predators and primarily hunt large ungulates like deer and elk
 - They are crepuscular, most active at dawn and dusk
 - Pups are born blind and deaf, becoming independent at around two years
+- Wolves have one of the strongest bite forces among canines
