@@ -15,3 +15,4 @@ Elephants are the largest land animals on Earth, belonging to the family Elephan
 - Elephants live in matriarchal herds led by the oldest female
 - They show complex social bonds, mourning behavior, and self-recognition in mirrors
 - Adult males leave the herd and live mostly solitary or in bachelor groups
+- Elephants use infrasound to communicate over several kilometres
