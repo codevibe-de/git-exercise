@@ -15,3 +15,4 @@ The red fox (*Vulpes vulpes*) is the largest of the true foxes and the most wide
 - Red foxes are omnivores, eating rodents, rabbits, fruit, insects, and carrion
 - They are primarily solitary hunters but maintain loose family territories
 - Foxes cache surplus food by burying it and can remember many cache locations
+- Red foxes use the Earth's magnetic field to aim their pounce
