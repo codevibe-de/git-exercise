@@ -15,3 +15,4 @@ Penguins are flightless seabirds adapted to life in the Southern Hemisphere.
 - Most species are highly social and nest in large, noisy colonies called rookeries
 - Emperor penguins breed in Antarctic winter; males incubate eggs on their feet for 65 days
 - They communicate through vocalizations and can recognize their mate's call in a crowd
+- The largest emperor-penguin colonies hold tens of thousands of birds
