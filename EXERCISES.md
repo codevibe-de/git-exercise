@@ -10,8 +10,7 @@ Vertrauen und Verständnis im Umgang mit Git zu erwerben.
 ## So gehst du vor
 
 Für jede Aufgabe ist bereits ein eigener Branch vorbereitet. Die Aufgaben bauen **nicht** aufeinander auf – du kannst
-sie
-in beliebiger Reihenfolge und mehrfach bearbeiten.
+sie in beliebiger Reihenfolge und mehrfach bearbeiten.
 
 **Branch-Schema:** Jede Aufgabe hat eine Kennung (`c1`, `c2`, `s1` … `r4`), die zugleich der Name der Branch-Gruppe ist.
 Der Einstiegs-Branch heißt immer `<kennung>/start`. Benötigt eine Aufgabe einen zweiten Branch, trägt dieser dieselbe
@@ -25,6 +24,10 @@ Kennung mit einer Rolle als Suffix:
 | `/upstream` | Branch, auf den du rebasen sollst (bei `r*`).             |
 | `/target`   | Richtiger Ziel-Branch für einen Cherry-Pick (bei `c2`).   |
 | `/origin`   | Simuliert einen bereits gepushten Stand (bei `r2`).       |
+
+Hinweis: Es ist hilfreich, sich vor einer Aufgabe die Commit-Historie der Branches der Aufgabe anzuschauen. Dazu
+kann `git log` mit Benennung mehrerer Ausgangs-Revisions genutzt werden, z.B.
+`git log --oneline --graph c1/start c1/other`.
 
 ## Commit
 
