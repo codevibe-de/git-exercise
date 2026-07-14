@@ -4,7 +4,7 @@ The red fox (*Vulpes vulpes*) is the largest of the true foxes and the most wide
 
 ## Characteristics
 
-- Found across the entire Northern Hemisphere and introduced to Australia
+- Present throughout the Northern Hemisphere, with introduced populations in Australia
 - Typically weighs 3–11 kg with a body length of 45–90 cm plus a bushy tail
 - Fur is usually rusty red, with white underparts and a white-tipped tail
 - They have vertically slit pupils, giving excellent low-light vision
