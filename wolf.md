@@ -4,7 +4,7 @@ The wolf (*Canis lupus*) is a large canine native to Eurasia and North America.
 
 ## Characteristics
 
-- Wolves live in family-based packs with a clear social hierarchy
+- Wolves live in tightly bonded packs led by a single breeding pair
 - They communicate through howling, body language, and scent marking
 - An adult wolf weighs between 25 and 80 kg depending on the region
 - Their coat colors range from white and gray to brown and black
