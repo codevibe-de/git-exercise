@@ -12,6 +12,6 @@ The wolf (*Canis lupus*) is a large canine native to Eurasia and North America.
 
 ## Behavior
 
-- Wolves are apex predators and primarily hunt large ungulates like deer and elk
+- Wolves are apex hunters, preying chiefly on large ungulates like deer and elk
 - They are crepuscular, most active at dawn and dusk
 - Pups are born blind and deaf, becoming independent at around two years
