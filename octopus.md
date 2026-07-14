@@ -15,3 +15,4 @@ The octopus is a soft-bodied, eight-limbed mollusk of the order Octopoda.
 - Octopuses are solitary and highly territorial, living in dens among rocks or coral
 - They are capable of using tools, solving puzzles, and navigating mazes
 - After laying eggs, females guard them continuously and die shortly after they hatch
+- Some octopuses mimic other sea creatures to escape predators
